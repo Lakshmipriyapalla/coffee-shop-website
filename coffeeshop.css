@@ -1,0 +1,89 @@
+body{
+    margin-top: 0px;
+    margin-left: 0px;
+}
+.coffee-header{
+    height: 100px;
+    width: 100%;
+   position: fixed;
+    background-color:#0a2d42 ;
+    left: 0px;
+    right: 0px;
+    z-index: 100;
+}
+.div-logo{
+    display: block;
+    /* margin-top: 10px; */
+   height: 100%;
+   float: left;
+   margin: 10px;
+}
+.text-logo{
+    color: white;
+    display: block;
+     font-family: "Helvetica Neue";
+    font-weight: bold;
+  }
+.coffee-nav{
+   float: right;
+}
+.coffee-nav a{
+    color: white;
+    font-family: "Helvetica Neue";
+    padding-right: 20px;
+    padding-top: 12%;
+    display: inline-block;
+}
+.site-content{
+    top: 78px;
+    /* width: 100%; */
+    position: absolute;
+    width: 100%;
+}
+.img-content{
+    background-image:url(background-image.jpg);
+    background-repeat: no-repeat;
+    background-size: auto;
+    margin-top: 20px;
+    height: 700px;
+    width: 100%;
+}
+.quote{
+   color: white;
+   text-align: center;
+   top: 30px;
+   position: relative;
+   width: 100%;
+}
+.card-list{
+ width: 100%;
+ height: 400px;
+}
+#product{
+    text-align: center;
+}
+.card{
+    padding-left: 1.5%;
+    height: 300px;
+    width: 22%;
+    text-align: center;
+    display: inline-block;
+}
+.card img{
+    width: 100%;
+}
+.order-section{
+   width: 100%;
+}
+#order{
+    text-align: center;
+}
+.form{
+   width: 200px;
+   margin: 0 auto;
+}
+.form input{
+    padding: 10px;
+    text-align: center;
+    margin: 10px;
+}
